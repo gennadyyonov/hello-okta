@@ -26,7 +26,7 @@ allprojects {
         set('jsonwebtokenVersion', '0.13.0')
         set('micrometerTracingVersion', 'latest.release')
         set('nimbusdsVersion', '10.11.1')
-        set('openApiVersion', '3.2.1')
+        set('openApiVersion', '3.3.0')
         set('springBootVersion', '4.2.0')
         set('springCloudVersion', '2026.0.0')
         set('springDependencyManagementVersion', '1.1.7')
